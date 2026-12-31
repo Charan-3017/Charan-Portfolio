@@ -82,14 +82,17 @@ export function Hero() {
             >
               <FolderGit2 size={16} /> View Projects
             </a>
-           <a
-           href="https://drive.google.com/file/d/1rBLFOtGceIEOYyi8RXqakdwshWKN34ur/view?usp=sharing"
-           target="_blank"
-           rel="noreferrer"
-           className="inline-flex items-center gap-2 rounded-full glass-strong px-6 py-3 text-sm font-semibold text-white hover:bg-white/10 hover:-translate-y-0.5 transition-all"
-            >
-          <Download size={16} /> Download Resume
-           </a>
+          
+<a
+  href="https://drive.google.com/uc?export=download&id=1rBLFOtGceIEOYyi8RXqakdwshWKN34ur"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-flex items-center gap-2 rounded-full glass-strong px-6 py-3 text-sm font-semibold text-white hover:bg-white/10 hover:-translate-y-0.5 transition-all"
+>
+  <Download size={16} />
+  Download Resume
+</a>
+
             <a
               href="#contact"
               className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white/90 border border-white/15 hover:border-[#38BDF8] hover:text-[#38BDF8] transition-all"
