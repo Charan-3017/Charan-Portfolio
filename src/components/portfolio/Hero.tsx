@@ -83,7 +83,7 @@ export function Hero() {
               <FolderGit2 size={16} /> View Projects
             </a>
             <a
-              href="https://drive.google.com/file/d/1vpw7l77lI7IDv6ltWGkzAy_RRVz9NgMp/view"
+              href="https://drive.google.com/file/d/1vpw7l77lI7IDv6ltWGkzAy_RRVz9NgMp/view?usp=sharing"
               download
               target="_blank"
               rel="noreferrer"
